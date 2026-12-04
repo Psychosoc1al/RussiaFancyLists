@@ -361,12 +361,12 @@
         • <a href="https://raw.githubusercontent.com/Psychosoc1al/RussiaFancyLists/bezmezhau/lists/hosts/bezmezhau-no-crutch.hosts"><code>bezmezhau-no-crutch.hosts</code></a>
       </td>
       <td>
-        • <!-- SIZE:lists/hosts/bezmezhau.hosts -->12.5 KB<!-- SIZE_END --><br>
-        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.hosts -->10.1 KB<!-- SIZE_END -->
+        • <!-- SIZE:lists/hosts/bezmezhau.hosts -->12.6 KB<!-- SIZE_END --><br>
+        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.hosts -->10.2 KB<!-- SIZE_END -->
       </td>
       <td>
-        • 439/1517<br>
-        • 439/1517
+        • 440/1517<br>
+        • 440/1517
       </td>
     </tr>
     <tr>
@@ -419,12 +419,12 @@
         • <a href="https://raw.githubusercontent.com/Psychosoc1al/RussiaFancyLists/bezmezhau/lists/hosts/bezmezhau-no-crutch.adguard.txt"><code>bezmezhau-no-crutch.adguard.txt</code></a>
       </td>
       <td>
-        • <!-- SIZE:lists/hosts/bezmezhau.adguard.txt -->29.1 KB<!-- SIZE_END --><br>
-        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.adguard.txt -->23.6 KB<!-- SIZE_END -->
+        • <!-- SIZE:lists/hosts/bezmezhau.adguard.txt -->29.3 KB<!-- SIZE_END --><br>
+        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.adguard.txt -->23.8 KB<!-- SIZE_END -->
       </td>
       <td>
-        • 439/1517<br>
-        • 439/1517
+        • 440/1517<br>
+        • 440/1517
       </td>
     </tr>
     <tr>
@@ -450,7 +450,7 @@
 
 ## ⚡ Статус Smart DNS
 <!-- STATUS_START -->
-- **Bezmezhau**: 💚
+- **Bezmezhau**: 💚💚
 
 > [!NOTE]
 > Каждое сердечко обозначает доступный IP-адрес сервера Smart DNS (💚).
