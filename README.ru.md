@@ -362,11 +362,11 @@
       </td>
       <td>
         • <!-- SIZE:lists/hosts/bezmezhau.hosts -->12.6 KB<!-- SIZE_END --><br>
-        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.hosts -->10.2 KB<!-- SIZE_END -->
+        • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.hosts -->10.3 KB<!-- SIZE_END -->
       </td>
       <td>
-        • 440/1517<br>
-        • 440/1517
+        • 441/1517<br>
+        • 441/1517
       </td>
     </tr>
     <tr>
@@ -419,12 +419,12 @@
         • <a href="https://raw.githubusercontent.com/Psychosoc1al/RussiaFancyLists/bezmezhau/lists/hosts/bezmezhau-no-crutch.adguard.txt"><code>bezmezhau-no-crutch.adguard.txt</code></a>
       </td>
       <td>
-        • <!-- SIZE:lists/hosts/bezmezhau.adguard.txt -->29.3 KB<!-- SIZE_END --><br>
+        • <!-- SIZE:lists/hosts/bezmezhau.adguard.txt -->29.4 KB<!-- SIZE_END --><br>
         • <!-- SIZE:lists/hosts/bezmezhau-no-crutch.adguard.txt -->23.8 KB<!-- SIZE_END -->
       </td>
       <td>
-        • 440/1517<br>
-        • 440/1517
+        • 441/1517<br>
+        • 441/1517
       </td>
     </tr>
     <tr>
